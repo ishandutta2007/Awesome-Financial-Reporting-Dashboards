@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Intuit Financial Dashboard (QuickBooks Performance Center & Spreadsheet Sync)](https://intuit.com)**  
-
-  Built-in cloud financial dashboard and reporting suite inside QuickBooks Online and Enterprise featuring customizable P&L, Balance Sheet, Cash Flow, KPI scorecards, and live Excel-linked management packs.
-
-
-
-- **[Fathom](https://fathomhq.com)**  
-
-  Financial analysis, management reporting, cash-flow forecasting, and multi-entity consolidation platform integrating natively with Xero, QuickBooks, MYOB, and Excel spreadsheets.
-
-
-
-- **[Jirav](https://jirav.com)**  
-
-  All-in-one FP&A and financial dashboard software uniting driver-based financial modeling, workforce planning, three-statement reporting, and executive KPI scorecards.
-
-
-
-- **[Mosaic (Strategic Finance / HiBob FP&A)](https://mosaic.tech)**  
-
-  Strategic finance platform connecting ERP, CRM, HRIS, and billing data in real time to automate SaaS financial metrics, headcount reporting, and board-ready cash-flow dashboards.
-
-
-
-- **[Datarails](https://datarails.com)**  
-
-  Excel-native FP&A and financial reporting solution automating ERP/CRM data consolidation, variance analysis, and interactive web dashboards while preserving native Excel models.
-
-
-
-- **[Cube Cloud](https://cube.dev)**  
-
-  Universal semantic layer and FP&A reporting hub featuring native Excel and Google Sheets add-ins (`Cube for Excel`) that sync governed warehouse metrics and dimensional rollups bi-directionally.
-
-
-
-- **[Vena Solutions](https://venasolutions.com)**  
-
-  Complete financial reporting and FP&A platform combining a native Microsoft Excel interface with a centralized OLAP database, workflow approvals, and audit-ready management dashboards.
-
-
-
-- **[Planful](https://planful.com)**  
-
-  Cloud Financial Performance Management (FPM) suite automating structured budgeting, financial consolidation, cash-flow forecasting, and executive management reporting.
-
-
-
-- **[Spotlight Reporting](https://spotlightreporting.com)**  
-
-  Cloud financial reporting, multi-entity consolidation, and three-way forecasting suite built for CFOs and accounting firms using Xero, QuickBooks, Sage, and custom executive board packs.
-
-
-
-- **[Syft Analytics (by Xero)](https://syftanalytics.com)**  
-
-  Interactive financial reporting, multi-currency consolidation, and benchmarking platform transforming Xero, QuickBooks, and Sage ledger data into visual management reports.
+| Product | Description | Starting Tier Pricing | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Intuit Financial Dashboard (QuickBooks Performance Center & Spreadsheet Sync)](https://intuit.com)** | Built-in cloud financial dashboard and reporting suite inside QuickBooks Online and Enterprise featuring customizable P&L, Balance Sheet, Cash Flow, KPI scorecards, and live Excel-linked management packs. | $38/mo (QuickBooks Online Simple Start, 1 user) | 30-day free trial (full feature access; cannot stack with promo discounts) | ~$21.45B annual revenue (FY26); ~$70B–$130B+ market cap (NASDAQ: INTU) |
+| **[Vena Solutions](https://venasolutions.com)** | Complete financial reporting and FP&A platform combining a native Microsoft Excel interface with a centralized OLAP database, workflow approvals, and audit-ready management dashboards. | ~$75,000/yr+ first-year mid-market deployment (~$450/user/mo avg) | No free tier; no free trial (sales-led demo only) | >$100M ARR (est. $116M–$148M revenue; ~$450M+ raised) |
+| **[Planful](https://planful.com)** | Cloud Financial Performance Management (FPM) suite automating structured budgeting, financial consolidation, cash-flow forecasting, and executive management reporting. | ~$40,000–$50,000+/yr median mid-market contract | No free tier; no free trial (sales-led demo only) | Est. $100M–$250M annual revenue (PE-backed by Vector Capital) |
+| **[Datarails](https://datarails.com)** | Excel-native FP&A and financial reporting solution automating ERP/CRM data consolidation, variance analysis, and interactive web dashboards while preserving native Excel models. | ~$6,000–$24,000/yr (Professional tier, ~2 users, 1 integration) | No free tier; no free trial (sales-led demo & PoC only) | ~$550M valuation (Series C); est. $50M–$92M ARR |
+| **[Jirav](https://jirav.com)** | All-in-one FP&A and financial dashboard software uniting driver-based financial modeling, workforce planning, three-statement reporting, and executive KPI scorecards. | ~$10,000/yr (Direct Starter); $50/mo (Accounting Firm Controller Essentials) | No free tier; no free trial (demo-first evaluation only) | ~$128M valuation (Series B); est. $4M–$10M+ ARR |
+| **[Syft Analytics (by Xero)](https://syftanalytics.com)** | Interactive financial reporting, multi-currency consolidation, and benchmarking platform transforming Xero, QuickBooks, and Sage ledger data into visual management reports. | $23–$25/mo (standalone base plan; included in select Xero plans) | 14-day free trial (full dashboard & consolidation access) | Up to $70M acquisition by Xero (2024; $40M upfront) |
+| **[Cube Cloud](https://cube.dev)** | Universal semantic layer and FP&A reporting hub featuring native Excel and Google Sheets add-ins (`Cube for Excel`) that sync governed warehouse metrics and dimensional rollups bi-directionally. | $40/developer/mo + ~$0.10/CCU ($99/mo minimum spend) | Forever Free ($0/mo): max 2 single-instance deployments, 1 API instance, 2 Cube Store workers, 1,000 queries/day | ~$46.7M total VC funding (Series B; valuation undisclosed) |
+| **[Mosaic (Strategic Finance / HiBob FP&A)](https://mosaic.tech)** | Strategic finance platform connecting ERP, CRM, HRIS, and billing data in real time to automate SaaS financial metrics, headcount reporting, and board-ready cash-flow dashboards. | ~$24,000+/yr historical median ACV (now custom HiBob bundle) | No free tier; no free trial (sales-led demo only) | ~$35M acquisition by HiBob (2025) |
+| **[Spotlight Reporting](https://spotlightreporting.com)** | Cloud financial reporting, multi-entity consolidation, and three-way forecasting suite built for CFOs and accounting firms using Xero, QuickBooks, Sage, and custom executive board packs. | $75/mo (single-org CFO plan); $329/mo (Standard Practice, up to 10 orgs) | 14-day free trial (no credit card required; sample Xero/QBO/Sage integrations) | Est. $10M–$11M annual revenue (~$3.6M+ VC raised) |
+| **[Fathom](https://fathomhq.com)** | Financial analysis, management reporting, cash-flow forecasting, and multi-entity consolidation platform integrating natively with Xero, QuickBooks, MYOB, and Excel spreadsheets. | $59/mo (Fathom Pro Starter, 1 company); $67/mo (Portfolio, up to 100 companies) | 14-day free trial (full feature access, no credit card required) | Undisclosed (subsidiary of The Access Group) |
 
 
 
